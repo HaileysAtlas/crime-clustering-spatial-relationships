@@ -1,0 +1,45 @@
+City,Crime,Spec,Segments,Hot95,Cold95,Bins_identical_pct,Note
+Chicago,All,IVD,50118,1463,0,100.0,Nov 17 run
+Chicago,All,IVD2,50118,1454,0,100.0,Nov 17 run
+Chicago,All,FDB,50118,6989,5241,100.0,Nov 17 run
+Chicago,All,ZOID,50118,7129,5598,99.998,Nov 17 run
+Chicago,All,KNN,50118,2867,0,100.0,Nov 17 run
+Chicago,Violent,IVD,50118,1682,0,100.0,Nov 17 run
+Chicago,Violent,IVD2,50118,1681,0,100.0,Nov 17 run
+Chicago,Violent,FDB,50118,7538,4539,99.994,Nov 17 run
+Chicago,Violent,ZOID,50118,7692,5103,100.0,Nov 17 run
+Chicago,Violent,KNN,50118,2843,0,100.0,Nov 17 run
+Chicago,Property,IVD,50118,720,0,100.0,Nov 17 run
+Chicago,Property,IVD2,50118,714,0,100.0,Nov 17 run
+Chicago,Property,FDB,50118,4340,1,100.0,Nov 17 run
+Chicago,Property,ZOID,50118,4426,1,100.0,Nov 17 run
+Chicago,Property,KNN,50118,1454,0,100.0,Nov 17 run
+Chicago,Narcotics,IVD,50118,401,0,100.0,Nov 17 run
+Chicago,Narcotics,IVD2,50118,394,0,100.0,Nov 17 run
+Chicago,Narcotics,FDB,50118,2066,0,100.0,Nov 17 run
+Chicago,Narcotics,ZOID,50118,2101,0,100.0,Nov 17 run
+Chicago,Narcotics,KNN,50118,870,0,100.0,Nov 17 run
+Houston,All,IVD,68715,1547,0,100.0,
+Houston,All,IVD2,68715,1543,0,100.0,
+Houston,All,FDB,68715,6026,2868,100.0,
+Houston,All,KNN,68715,2241,0,100.0,
+Houston,All,NET,68715,3343,0,100.0,.gwt with self-neighbors
+Houston,Violent,IVD,68715,1317,0,100.0,
+Houston,Violent,IVD2,68715,1290,0,100.0,
+Houston,Violent,FDB,68715,5900,1482,100.0,
+Houston,Violent,KNN,68715,2269,0,100.0,
+Houston,Violent,NET,68715,3144,0,100.0,.gwt with self-neighbors
+Houston,Property,IVD,68715,1274,0,100.0,
+Houston,Property,IVD2,68715,1271,0,100.0,
+Houston,Property,FDB,68715,5860,276,100.0,
+Houston,Property,KNN,68715,1865,0,100.0,
+Houston,Property,NET,68715,2787,0,100.0,.gwt with self-neighbors
+Houston,Narcotics,IVD,68715,752,0,100.0,
+Houston,Narcotics,IVD2,68715,700,0,100.0,
+Houston,Narcotics,FDB,68715,4664,0,100.0,
+Houston,Narcotics,KNN,68715,1575,0,100.0,
+Houston,Narcotics,NET,68715,2195,0,100.0,.gwt with self-neighbors
+Chicago,All,NET,50118,3471,0,100.0,.gwt with self-neighbors
+Chicago,Violent,NET,50118,3668,0,100.0,.gwt with self-neighbors
+Chicago,Property,NET,50118,1863,0,100.0,.gwt with self-neighbors
+Chicago,Narcotics,NET,50118,1001,0,100.0,.gwt with self-neighbors

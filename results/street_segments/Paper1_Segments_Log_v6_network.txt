@@ -1,0 +1,67 @@
+14:23:18 Working geodatabase: C:\Users\hnric\Documents\Paper1_Segments_Work\Net_20261119_142318.gdb
+14:23:48 Houston: network contiguity via route A .gwt file
+14:24:02 Houston All NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'
+14:24:20 Houston Violent NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'
+14:24:36 Houston Property NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'
+14:24:52 Houston Narcotics NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'
+14:25:22 Chicago: network contiguity via route A .gwt file
+14:25:36 Chicago All NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'
+14:25:51 Chicago Violent NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'
+14:26:07 Chicago Property NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'
+14:26:22 Chicago Narcotics NET FAILED:
+Traceback (most recent call last):
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 111, in <module>
+    n, hot, cold, pct = compare(out, oid2seg, py, c)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/hnric/AppData/Local/Temp/ArcGISProTemp12144/xpython_12144/788220705.py", line 38, in compare
+    for src, b in cur:
+RuntimeError: Cannot find field 'SOURCE_ID'

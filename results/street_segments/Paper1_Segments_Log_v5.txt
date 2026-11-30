@@ -1,0 +1,62 @@
+13:24:39 Inputs ready in C:\Users\hnric\Documents\Paper1_Segments_Work
+13:24:40 Working geodatabase: C:\Users\hnric\Documents\Paper1_Segments_Work\Seg_20261119_132439.gdb
+13:25:03 Houston: 68,715 segments, distance threshold 1,725.34 ft
+13:25:23 Houston  All       IVD   hot   1547 cold      0  bins identical 100.000%   (0.7 min)
+13:25:39 Houston  All       IVD2  hot   1543 cold      0  bins identical 100.000%   (1.0 min)
+13:25:52 Houston  All       FDB   hot   6026 cold   2868  bins identical 100.000%   (1.2 min)
+13:26:05 Houston  All       KNN   hot   2241 cold      0  bins identical 100.000%   (1.4 min)
+13:26:44 Houston: .swm conversion failed:
+ERROR 000582: Error occurred during execution.
+
+13:26:44 Houston: trying ASCII weights file
+13:26:51 Houston All NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:28:28 Houston  Violent   IVD   hot   1317 cold      0  bins identical 100.000%   (3.8 min)
+13:29:48 Houston  Violent   IVD2  hot   1290 cold      0  bins identical 100.000%   (5.1 min)
+13:30:59 Houston  Violent   FDB   hot   5900 cold   1482  bins identical 100.000%   (6.3 min)
+13:31:42 Houston  Violent   KNN   hot   2269 cold      0  bins identical 100.000%   (7.0 min)
+13:31:47 Houston Violent NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:32:33 Houston  Property  IVD   hot   1274 cold      0  bins identical 100.000%   (7.9 min)
+13:33:22 Houston  Property  IVD2  hot   1271 cold      0  bins identical 100.000%   (8.7 min)
+13:34:15 Houston  Property  FDB   hot   5860 cold    276  bins identical 100.000%   (9.6 min)
+13:35:06 Houston  Property  KNN   hot   1865 cold      0  bins identical 100.000%   (10.4 min)
+13:35:14 Houston Property NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:36:05 Houston  Narcotics IVD   hot    752 cold      0  bins identical 100.000%   (11.4 min)
+13:36:59 Houston  Narcotics IVD2  hot    700 cold      0  bins identical 100.000%   (12.3 min)
+13:37:48 Houston  Narcotics FDB   hot   4664 cold      0  bins identical 100.000%   (13.1 min)
+13:38:37 Houston  Narcotics KNN   hot   1575 cold      0  bins identical 100.000%   (13.9 min)
+13:38:43 Houston Narcotics NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:41:45 Houston Optimized Hot Spot Analysis on centroids: 95% hot 4182, cold 47 (scale in Paper1_Segments_OHSA_v5.txt)
+13:42:31 Chicago: 50,118 segments, distance threshold 1,031.02 ft
+13:43:41 Chicago: .swm conversion failed:
+ERROR 000582: Error occurred during execution.
+
+13:43:41 Chicago: trying ASCII weights file
+13:43:48 Chicago All NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:43:54 Chicago Violent NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:44:01 Chicago Property NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:44:07 Chicago Narcotics NET FAILED:
+Failed to execute. Parameters are not valid.
+ERROR 000814: Invalid file type
+Failed to execute (HotSpots).
+13:46:48 Chicago Optimized Hot Spot Analysis on centroids: 95% hot 4664, cold 41 (scale in Paper1_Segments_OHSA_v5.txt)

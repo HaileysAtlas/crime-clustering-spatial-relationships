@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated article."
+title: "Same Crimes, Different Hotspots: code and data"
+authors:
+  - family-names: Richardson
+    given-names: Hailey N.
+    affiliation: "Laboratory for Location Science, Department of Geography and the Environment, The University of Alabama"
+  - family-names: Curtin
+    given-names: Kevin M.
+    affiliation: "Laboratory for Location Science, Department of Geography and the Environment, The University of Alabama"
+license: MIT
+repository-code: "https://github.com/HaileysAtlas/crime-clustering-spatial-relationships"
+date-released: 2026-11-30
+preferred-citation:
+  type: article
+  title: "Same Crimes, Different Hotspots: The Influence of Spatial Representation on Crime Clustering Analyses"
+  authors:
+    - family-names: Richardson
+      given-names: Hailey N.
+    - family-names: Curtin
+      given-names: Kevin M.
+  status: submitted

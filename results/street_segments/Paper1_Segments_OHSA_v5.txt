@@ -1,0 +1,71 @@
+===== Houston (segment centroids): 95% hot 4182, 95% cold 47
+Start Time: Thursday, November 19, 2026 1:39:03 PM
+json:
+{"element": "h5", "data": "Initial Data Assessment"}
+Making sure there are enough weighted features for analysis....
+json:
+{"element": "unorderedlist", "data": ["There are 68715 valid input features."]}
+Evaluating the Analysis Field values....
+json:
+[{"element": "table", "data": [["Min", "0.0000"], ["Max", "590.0000"], ["Mean", "2.9115"], ["Std. Dev.", "12.1381"]], "elementProps": {"striped": "true", "className": "small", "noHeader": true, "title": "ALL_C Properties:", "0": {"align": "left", "pad": "0px", "wrap": true}, "1": {"align": "right", "pad": "0px", "wrap": true}}}]
+Looking for locational outliers....
+json:
+{"element": "unorderedlist", "data": ["There were 955 outlier locations; these will not be used to compute the optimal fixed distance band."]}
+json:
+{"element": "h5", "data": "Scale of Analysis"}
+Looking for an optimal scale of analysis by assessing the intensity of clustering at increasing distances....
+json:
+{"element": "unorderedlist", "data": ["The optimal fixed distance band is based on peak clustering found at 1970.5752 feet"]}
+json:
+{"element": "h5", "data": "Hot Spot Analysis"}
+Finding statistically significant clusters of high and low ALL_C values....
+json:
+{"element": "unorderedlist", "data": ["There are 4860 output features statistically significant based on an FDR correction for multiple testing and spatial dependence."]}
+json:
+{"element": "unorderedlist", "data": [".6% of features had less than 8 neighbors based on the distance band of 1970.5752 feet"]}
+json:
+{"element": "h5", "data": "Output"}
+Creating output feature class: C:\Users\hnric\Documents\Paper1_Segments_Work\Seg_20261119_132439.gdb\OHSA_Houston_All
+json:
+{"element": "orderedlist", "data": ["Red output features represent hot spots where high ALL_C values cluster.", "Blue output features represent cold spots where low ALL_C values cluster."]}
+
+
+Succeeded at Thursday, November 19, 2026 1:41:45 PM (Elapsed Time: 2 minutes 42 seconds)
+
+===== Chicago (segment centroids): 95% hot 4664, 95% cold 41
+Start Time: Thursday, November 19, 2026 1:44:20 PM
+json:
+{"element": "h5", "data": "Initial Data Assessment"}
+Making sure there are enough weighted features for analysis....
+json:
+{"element": "unorderedlist", "data": ["There are 50118 valid input features."]}
+Evaluating the Analysis Field values....
+json:
+[{"element": "table", "data": [["Min", "0.0000"], ["Max", "493.0000"], ["Mean", "5.0886"], ["Std. Dev.", "11.0467"]], "elementProps": {"striped": "true", "className": "small", "noHeader": true, "title": "ALL_C Properties:", "0": {"align": "left", "pad": "0px", "wrap": true}, "1": {"align": "right", "pad": "0px", "wrap": true}}}]
+Looking for locational outliers....
+json:
+{"element": "unorderedlist", "data": ["There were 203 outlier locations; these will not be used to compute the optimal fixed distance band."]}
+json:
+{"element": "h5", "data": "Scale of Analysis"}
+Looking for an optimal scale of analysis by assessing the intensity of clustering at increasing distances....
+json:
+{"element": "unorderedlist", "data": ["No optimal distance was found using this method."]}
+Determining an optimal distance using the spatial distribution of features....
+json:
+{"element": "unorderedlist", "data": ["The optimal fixed distance band is based on the average distance to 30 nearest neighbors: 1032.0000 feet"]}
+json:
+{"element": "h5", "data": "Hot Spot Analysis"}
+Finding statistically significant clusters of high and low ALL_C values....
+json:
+{"element": "unorderedlist", "data": ["There are 6137 output features statistically significant based on an FDR correction for multiple testing and spatial dependence."]}
+json:
+{"element": "unorderedlist", "data": [".9% of features had less than 8 neighbors based on the distance band of 1032.0000 feet"]}
+json:
+{"element": "h5", "data": "Output"}
+Creating output feature class: C:\Users\hnric\Documents\Paper1_Segments_Work\Seg_20261119_132439.gdb\OHSA_Chicago_All
+json:
+{"element": "orderedlist", "data": ["Red output features represent hot spots where high ALL_C values cluster.", "Blue output features represent cold spots where low ALL_C values cluster."]}
+
+
+Succeeded at Thursday, November 19, 2026 1:46:47 PM (Elapsed Time: 2 minutes 27 seconds)
+
