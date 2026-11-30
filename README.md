@@ -29,7 +29,7 @@ Raw incident files are not included because of their size. They are public and c
 - **Chicago crimes, 2024**: City of Chicago Data Portal, *Crimes – 2001 to Present* (dataset `ijzp-q8t2`), https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2, filtered to calendar year 2024.
 - **Chicago police beats and districts**: City of Chicago Data Portal, *Boundaries – Police Beats (current)* and *Boundaries – Police Districts (current)*.
 - **Chicago street centerlines**: City of Chicago Data Portal, *Street Center Lines* (transportation export dated 2024-09-30).
-- **Houston crimes, 2024**: Houston Police Department, NIBRS public crime data, 2024 (`NIBRSPublicView2024.xlsx`), https://www.houstontx.gov/police/cs/crime-stats-archives.htm.
+- **Houston crimes, 2024**: Houston Police Department, NIBRS public crime data for 2024 (`NIBRSPublicView2024.xlsx`), from the HPD crime statistics page (https://www.houstontx.gov/police/cs/).
 - **Houston police beats**: City of Houston, `COH_POLICE_BEATS`.
 - **Houston roads**: U.S. Census Bureau, TIGER/Line 2022 roads, Harris County, TX (`tl_rd22_48201_roads`).
 
